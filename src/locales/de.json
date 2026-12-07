@@ -14,9 +14,9 @@
   "authentication": {
     "title": "Authentifizierung als Führungskraft",
     "text": "Bitte authentifzieren Sie sich als Führungskraft mit dem Token, der Ihnen per Mail zugesendet wurde.",
-    "help":"Keinen Token erhalten? Kontaktieren Sie den",
+    "help": "Keinen Token erhalten? Kontaktieren Sie den",
     "fieldLabel": "Authentifizierungstoken",
-    "placeholder":"Kopieren Sie den Token hierein."
+    "placeholder": "Kopieren Sie den Token hierein."
   },
   "reporting": {
     "start": "Startzeit",
@@ -77,6 +77,15 @@
     "question5": "Wann ist eine Referenz ungültig?",
     "answer5": "Eine Referenz wird ungültig, wenn der Vertrag abgelaufen ist, gelöscht wird, oder die Hilfskraft eine neue Referenz-ID erzeugt hat.",
     "info": "Weitere Informationen {link}"
+  },
+  "vacationCalculator": {
+    "title": "Urlaubsrechner",
+    "explanation": "Dieser Rechner ermöglicht es Ihnen den Urlaubsanspruch einer Hilfskraft anhand der monatlichen Soll-Arbeitszeit zu ermitteln. Geben Sie die Soll-Arbeitszeit im Format HH:MM ein; sie wird mit dem angezeigten Umrechnungsfaktor multipliziert. Das Ergebnis wird im Format HH:MM angezeigt. Mit jedem Monat den eine eine Hilfskraft angestellt ist entsteht mehr Urlaubsanspruch. Der hier berechenete Wert ist somit kein Maximalwert pro Monat oder Limit.",
+    "debitWorktimeLabel": "Monatliche Soll-Arbeitszeit",
+    "minutesLabel": "Minuten pro Monat",
+    "factorLabel": "Umrechnungsfaktor",
+    "resultLabel": "Urlaubsanspruch / Monat",
+    "invalidFormat": "Falsches Format: Bitte HH:MM verwenden."
   },
   "errors": {
     "error Occured": "Ein Fehler ist aufgetreten"

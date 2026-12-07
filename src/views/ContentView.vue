@@ -4,6 +4,7 @@ import AdminToolbar from "@/components/AdminToolbar.vue";
 import MonthSwitcher from "@/components/MonthSwitcher.vue";
 import ReportManagement from "@/components/ReportManagement.vue";
 import ReportingDisplay from "@/components/ReportingDisplay.vue";
+import VacationCalculator from "@/components/VacationCalculator.vue";
 import { ref } from "vue";
 import { subMonths } from "date-fns";
 
@@ -24,6 +25,11 @@ viewDate.value.setDate(1);
           <ReportManagement
             @refetch-reports="refetechReports = true"
           ></ReportManagement>
+        </v-col>
+      </v-row>
+      <v-row>
+        <v-col>
+          <VacationCalculator></VacationCalculator>
         </v-col>
       </v-row>
       <v-row justify="center">
