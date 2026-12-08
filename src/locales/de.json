@@ -89,5 +89,13 @@
   },
   "errors": {
     "error Occured": "Ein Fehler ist aufgetreten"
+  },
+  "faq": {
+    "title": "FAQ",
+    "back": "Zurück",
+    "loadError": "Die FAQ konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+    "text": "Weitere Informationen finden Sie in unserem {link}.",
+    "linktext": "Benutzerhandbuch",
+    "url": "https://clockgu.gitbook.io/clock-benutzerhandbuch"
   }
 }

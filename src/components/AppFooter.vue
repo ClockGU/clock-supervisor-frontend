@@ -3,14 +3,17 @@
     <v-row justify="center" no-gutters>
         <v-col class="text-center d-flex align-center justify-center flex-column">
           <div class="d-flex align-center justify-center  my-2">
-            <a
+            <v-btn
               v-for="link in links"
               :key="link.text"
-              :href="link.to"
+              :href="link.href"
+              :to="link.to"
               color="white"
+              variant="text"
+              rounded
             >
-              <v-btn color="white" variant="text" rounded>{{ link.text }}</v-btn>
-            </a>
+              {{ link.text }}
+            </v-btn>
           </div>
 
           <div v-for="content in [0, 1, 2]" :key="content">
@@ -57,8 +60,9 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 
 const links = [
-  { text: "Datenschutz", to: "https://clock.uni-frankfurt.de/privacy" },
-  { text: "Impressum", to: "https://clock.uni-frankfurt.de/impressum" }
+  { text: "Datenschutz", href: "https://clock.uni-frankfurt.de/privacy" },
+  { text: "Impressum", href: "https://clock.uni-frankfurt.de/impressum" },
+  { text: "FAQ", to: "/faq" }
 ]
 
 const route = useRoute()
