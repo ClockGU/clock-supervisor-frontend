@@ -5,6 +5,7 @@
       {{ store.getters.user.last_name }}
     </v-toolbar-title>
     <v-spacer />
+    <v-btn variant="text" to="/faq">{{ $t("faq.title") }}</v-btn>
     <LanguageSwitcher/>
     <v-btn @click="logout"> Logout</v-btn>
   </v-toolbar>
