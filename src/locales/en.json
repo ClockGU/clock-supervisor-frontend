@@ -78,7 +78,24 @@
     "answer5": "A reference becomes invalid if a contract is expired, deleted or if the student assistant generated a new ID.",
     "info": "Further Information {link}"
   },
+  "vacationCalculator": {
+    "title": "Vacation calculator",
+    "explanation": "You can determine the vacation entitlement of an student assistant with this calculator based on the monthly required working time. Enter the monthly debit working time in the format HH:MM; it is multiplied by the conversion factor shown. The result is displayed in the format HH:MM. With every month a student assistant is employed, they accumulated more vacation entitlement. The value computed here does not pose a maximum value or a limit in any way. ",
+    "debitWorktimeLabel": "Monthly debit working time",
+    "minutesLabel": "Minutes per month",
+    "factorLabel": "Conversion factor",
+    "resultLabel": "Vacation entitlement / Month",
+    "invalidFormat": "Incorrect format: Please use HH:MM."
+  },
   "errors": {
     "error Occured": "An error occurred"
+  },
+  "faq": {
+    "title": "FAQ",
+    "back": "Back",
+    "loadError": "The FAQ could not be loaded. Please try again later.",
+    "text": "Please refer to the {link} for further information.",
+    "linktext": "user manual",
+    "url": "https://clockgu.gitbook.io/clock-benutzerhandbuch/v/manual_en/"
   }
 }
